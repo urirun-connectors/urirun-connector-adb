@@ -1,0 +1,66 @@
+{
+  "id": "adb",
+  "name": "ADB",
+  "status": "available",
+  "category": "Mobile",
+  "summary": "Control an Android device via ADB: screen capture, touch input, filesystem, app launch.",
+  "description": "ADB is an external urirun connector that drives Android devices through adb:// URI routes. Requires adb (platform-tools) on PATH or Android SDK. Supports both USB and WiFi ADB (adb connect). Target device is selected via ADB_SERIAL env var. Mutating routes (input/*, fs/command/*, app/command/*) touch a real device, so they default to dry-run; pass --execute (or mode=execute) to actually act.",
+  "useCases": [
+    "Capture Android screen as part of an automation flow.",
+    "Send tap/swipe/key input to an Android device remotely.",
+    "Read and write files on an Android device filesystem.",
+    "Launch apps or URLs on a connected Android device.",
+    "Use Nexus 7 / Android tablet as a urirun node."
+  ],
+  "flowExample": [
+    "adb://device/screen/query/capture",
+    "adb://device/input/command/tap",
+    "adb://device/fs/query/list"
+  ],
+  "requires": [
+    "python>=3.10",
+    "adb (Android platform-tools)"
+  ],
+  "install": {
+    "mode": "urirun-extra",
+    "pipSpec": "urirun-connector-adb @ git+https://github.com/if-uri/urirun-connector-adb.git@v0.1.0"
+  },
+  "provenance": "community",
+  "publisher": {
+    "name": "if-uri",
+    "url": "https://ifuri.com",
+    "github": "https://github.com/if-uri"
+  },
+  "docsUrl": "https://github.com/if-uri/urirun-connector-adb",
+  "keywords": [
+    "adb",
+    "android",
+    "mobile",
+    "kvm",
+    "input",
+    "screenshot",
+    "filesystem",
+    "connector"
+  ],
+  "routes": [
+    "adb://host/devices/query/list",
+    "adb://host/screen/query/capture",
+    "adb://host/screen/query/info",
+    "adb://host/input/command/tap",
+    "adb://host/input/command/swipe",
+    "adb://host/input/command/key",
+    "adb://host/input/command/text",
+    "adb://host/fs/query/list",
+    "adb://host/fs/query/read",
+    "adb://host/fs/command/write",
+    "adb://host/sys/query/info",
+    "adb://host/app/command/open",
+    "adb://host/app/query/list"
+  ],
+  "uriSchemes": [
+    "adb"
+  ],
+  "adapterKinds": [
+    "local-function"
+  ]
+}
