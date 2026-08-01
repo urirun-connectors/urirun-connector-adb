@@ -43,19 +43,20 @@
     "connector"
   ],
   "routes": [
+    "adb://host/app/command/open",
+    "adb://host/app/query/list",
     "adb://host/devices/query/list",
-    "adb://host/screen/query/capture",
-    "adb://host/screen/query/info",
-    "adb://host/input/command/tap",
-    "adb://host/input/command/swipe",
-    "adb://host/input/command/key",
-    "adb://host/input/command/text",
+    "adb://host/doctor/query/report",
+    "adb://host/fs/command/write",
     "adb://host/fs/query/list",
     "adb://host/fs/query/read",
-    "adb://host/fs/command/write",
-    "adb://host/sys/query/info",
-    "adb://host/app/command/open",
-    "adb://host/app/query/list"
+    "adb://host/input/command/key",
+    "adb://host/input/command/swipe",
+    "adb://host/input/command/tap",
+    "adb://host/input/command/text",
+    "adb://host/screen/query/capture",
+    "adb://host/screen/query/info",
+    "adb://host/sys/query/info"
   ],
   "uriSchemes": [
     "adb"

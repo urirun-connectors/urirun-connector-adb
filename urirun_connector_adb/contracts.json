@@ -1,95 +1,461 @@
 {
   "contracts": {
     "devices/query/list": {
-      "version": "v1", "effect": "query", "reversible": false,
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
       "inp": {},
-      "out": { "connector": "const:adb", "devices": "list", "count": "int" },
-      "errors": ["unreachable"],
-      "examples": [{ "payload": {}, "result": { "ok": true, "connector": "adb", "devices": [], "count": 0 } }]
+      "out": {
+        "connector": "const:adb",
+        "devices": "list",
+        "count": "int"
+      },
+      "errors": [
+        "unreachable"
+      ],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "devices": [],
+            "count": 0
+          }
+        }
+      ]
     },
     "screen/query/capture": {
-      "version": "v1", "effect": "query", "reversible": false,
-      "inp": { "device": "?str", "output": "?str" },
-      "out": { "connector": "const:adb", "action": "const:screen_capture", "output": "str", "bytes": "int", "kind": "str", "live": "bool" },
-      "errors": ["unreachable", "degraded-backend"],
-      "examples": [{ "payload": {}, "result": { "ok": true, "connector": "adb", "action": "screen_capture", "output": "/tmp/s.png", "bytes": 1024, "kind": "screenshot", "live": false } }]
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "output": "?str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "action": "const:screen_capture",
+        "output": "str",
+        "bytes": "int",
+        "kind": "str",
+        "live": "bool"
+      },
+      "errors": [
+        "unreachable",
+        "degraded-backend"
+      ],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "action": "screen_capture",
+            "output": "/tmp/s.png",
+            "bytes": 1024,
+            "kind": "screenshot",
+            "live": false
+          }
+        }
+      ]
     },
     "screen/query/info": {
-      "version": "v1", "effect": "query", "reversible": false,
-      "inp": { "device": "?str" },
-      "out": { "connector": "const:adb", "width": "int", "height": "int" },
-      "errors": ["unreachable", "degraded-backend"],
-      "examples": [{ "payload": {}, "result": { "ok": true, "connector": "adb", "width": 1080, "height": 2400 } }]
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {
+        "device": "?str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "width": "int",
+        "height": "int"
+      },
+      "errors": [
+        "unreachable",
+        "degraded-backend"
+      ],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "width": 1080,
+            "height": 2400
+          }
+        }
+      ]
     },
     "fs/query/list": {
-      "version": "v1", "effect": "query", "reversible": false,
-      "inp": { "device": "?str", "path": "?str" },
-      "out": { "connector": "const:adb", "path": "str", "entries": "list", "count": "int" },
-      "errors": ["unreachable", "degraded-backend"],
-      "examples": [{ "payload": { "path": "/sdcard" }, "result": { "ok": true, "connector": "adb", "path": "/sdcard", "entries": [], "count": 0 } }]
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "path": "?str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "path": "str",
+        "entries": "list",
+        "count": "int"
+      },
+      "errors": [
+        "unreachable",
+        "degraded-backend"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "path": "/sdcard"
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "path": "/sdcard",
+            "entries": [],
+            "count": 0
+          }
+        }
+      ]
     },
     "fs/query/read": {
-      "version": "v1", "effect": "query", "reversible": false,
-      "inp": { "device": "?str", "path": "str", "max_bytes": "?int" },
-      "out": { "connector": "const:adb", "path": "str", "bytes": "int" },
-      "errors": ["unreachable", "precondition-unmet", "degraded-backend"],
-      "examples": [{ "payload": { "path": "/sdcard/x.txt" }, "result": { "ok": true, "connector": "adb", "path": "/sdcard/x.txt", "bytes": 12 } }]
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "path": "str",
+        "max_bytes": "?int"
+      },
+      "out": {
+        "connector": "const:adb",
+        "path": "str",
+        "bytes": "int"
+      },
+      "errors": [
+        "unreachable",
+        "precondition-unmet",
+        "degraded-backend"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "path": "/sdcard/x.txt"
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "path": "/sdcard/x.txt",
+            "bytes": 12
+          }
+        }
+      ]
     },
     "sys/query/info": {
-      "version": "v1", "effect": "query", "reversible": false,
-      "inp": { "device": "?str" },
-      "out": { "connector": "const:adb" },
-      "errors": ["unreachable", "degraded-backend"],
-      "examples": [{ "payload": {}, "result": { "ok": true, "connector": "adb", "model": "Pixel", "manufacturer": "Google", "androidVersion": "14", "ip": "203.0.113.1" } }]
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {
+        "device": "?str"
+      },
+      "out": {
+        "connector": "const:adb"
+      },
+      "errors": [
+        "unreachable",
+        "degraded-backend"
+      ],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "model": "Pixel",
+            "manufacturer": "Google",
+            "androidVersion": "14",
+            "ip": "203.0.113.1"
+          }
+        }
+      ]
     },
     "app/query/list": {
-      "version": "v1", "effect": "query", "reversible": false,
-      "inp": { "device": "?str" },
-      "out": { "connector": "const:adb", "packages": "list", "count": "int" },
-      "errors": ["unreachable", "degraded-backend"],
-      "examples": [{ "payload": {}, "result": { "ok": true, "connector": "adb", "packages": [], "count": 0 } }]
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {
+        "device": "?str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "packages": "list",
+        "count": "int"
+      },
+      "errors": [
+        "unreachable",
+        "degraded-backend"
+      ],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "packages": [],
+            "count": 0
+          }
+        }
+      ]
     },
     "input/command/tap": {
-      "version": "v1", "effect": "command", "reversible": false,
-      "inp": { "device": "?str", "x": "int", "y": "int" },
-      "out": { "connector": "const:adb", "action": "const:input_tap", "x": "int", "y": "int", "executed": "const:true" },
-      "errors": ["unreachable", "precondition-unmet"],
-      "examples": [{ "payload": { "x": 100, "y": 200 }, "result": { "ok": true, "connector": "adb", "action": "input_tap", "x": 100, "y": 200, "executed": true } }]
+      "version": "v1",
+      "effect": "command",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "x": "int",
+        "y": "int"
+      },
+      "out": {
+        "connector": "const:adb",
+        "action": "const:input_tap",
+        "x": "int",
+        "y": "int",
+        "executed": "const:true"
+      },
+      "errors": [
+        "unreachable",
+        "precondition-unmet"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "x": 100,
+            "y": 200
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "action": "input_tap",
+            "x": 100,
+            "y": 200,
+            "executed": true
+          }
+        }
+      ]
     },
     "input/command/swipe": {
-      "version": "v1", "effect": "command", "reversible": false,
-      "inp": { "device": "?str", "x1": "int", "y1": "int", "x2": "int", "y2": "int", "duration_ms": "?int" },
-      "out": { "connector": "const:adb", "action": "const:input_swipe", "x1": "int", "y1": "int", "x2": "int", "y2": "int", "duration_ms": "int", "executed": "const:true" },
-      "errors": ["unreachable", "precondition-unmet"],
-      "examples": [{ "payload": { "x1": 10, "y1": 20, "x2": 30, "y2": 40 }, "result": { "ok": true, "connector": "adb", "action": "input_swipe", "x1": 10, "y1": 20, "x2": 30, "y2": 40, "duration_ms": 300, "executed": true } }]
+      "version": "v1",
+      "effect": "command",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "x1": "int",
+        "y1": "int",
+        "x2": "int",
+        "y2": "int",
+        "duration_ms": "?int"
+      },
+      "out": {
+        "connector": "const:adb",
+        "action": "const:input_swipe",
+        "x1": "int",
+        "y1": "int",
+        "x2": "int",
+        "y2": "int",
+        "duration_ms": "int",
+        "executed": "const:true"
+      },
+      "errors": [
+        "unreachable",
+        "precondition-unmet"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "x1": 10,
+            "y1": 20,
+            "x2": 30,
+            "y2": 40
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "action": "input_swipe",
+            "x1": 10,
+            "y1": 20,
+            "x2": 30,
+            "y2": 40,
+            "duration_ms": 300,
+            "executed": true
+          }
+        }
+      ]
     },
     "input/command/key": {
-      "version": "v1", "effect": "command", "reversible": false,
-      "inp": { "device": "?str", "key": "str" },
-      "out": { "connector": "const:adb", "action": "const:input_key", "keycode": "str", "executed": "const:true" },
-      "errors": ["unreachable", "precondition-unmet"],
-      "examples": [{ "payload": { "key": "HOME" }, "result": { "ok": true, "connector": "adb", "action": "input_key", "keycode": "KEYCODE_HOME", "executed": true } }]
+      "version": "v1",
+      "effect": "command",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "key": "str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "action": "const:input_key",
+        "keycode": "str",
+        "executed": "const:true"
+      },
+      "errors": [
+        "unreachable",
+        "precondition-unmet"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "key": "HOME"
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "action": "input_key",
+            "keycode": "KEYCODE_HOME",
+            "executed": true
+          }
+        }
+      ]
     },
     "input/command/text": {
-      "version": "v1", "effect": "command", "reversible": false,
-      "inp": { "device": "?str", "text": "str" },
-      "out": { "connector": "const:adb", "action": "const:input_text", "executed": "const:true" },
-      "errors": ["unreachable", "precondition-unmet"],
-      "examples": [{ "payload": { "text": "hello" }, "result": { "ok": true, "connector": "adb", "action": "input_text", "executed": true } }]
+      "version": "v1",
+      "effect": "command",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "text": "str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "action": "const:input_text",
+        "executed": "const:true"
+      },
+      "errors": [
+        "unreachable",
+        "precondition-unmet"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "text": "hello"
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "action": "input_text",
+            "executed": true
+          }
+        }
+      ]
     },
     "fs/command/write": {
-      "version": "v1", "effect": "command", "reversible": false,
-      "inp": { "device": "?str", "path": "str", "content": "?str", "bytes_b64": "?str" },
-      "out": { "connector": "const:adb", "action": "const:fs_write", "path": "str", "bytes": "int", "executed": "const:true" },
-      "errors": ["unreachable", "precondition-unmet", "degraded-backend"],
-      "examples": [{ "payload": { "path": "/sdcard/x.txt", "content": "hi" }, "result": { "ok": true, "connector": "adb", "action": "fs_write", "path": "/sdcard/x.txt", "bytes": 2, "executed": true } }]
+      "version": "v1",
+      "effect": "command",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "path": "str",
+        "content": "?str",
+        "bytes_b64": "?str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "action": "const:fs_write",
+        "path": "str",
+        "bytes": "int",
+        "executed": "const:true"
+      },
+      "errors": [
+        "unreachable",
+        "precondition-unmet",
+        "degraded-backend"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "path": "/sdcard/x.txt",
+            "content": "hi"
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "action": "fs_write",
+            "path": "/sdcard/x.txt",
+            "bytes": 2,
+            "executed": true
+          }
+        }
+      ]
     },
     "app/command/open": {
-      "version": "v1", "effect": "command", "reversible": false,
-      "inp": { "device": "?str", "uri": "?str", "package": "?str" },
-      "out": { "connector": "const:adb", "action": "const:app_open", "uri": "str", "package": "str", "executed": "const:true" },
-      "errors": ["unreachable", "precondition-unmet"],
-      "examples": [{ "payload": { "package": "com.android.settings" }, "result": { "ok": true, "connector": "adb", "action": "app_open", "uri": "", "package": "com.android.settings", "executed": true } }]
+      "version": "v1",
+      "effect": "command",
+      "reversible": false,
+      "inp": {
+        "device": "?str",
+        "uri": "?str",
+        "package": "?str"
+      },
+      "out": {
+        "connector": "const:adb",
+        "action": "const:app_open",
+        "uri": "str",
+        "package": "str",
+        "executed": "const:true"
+      },
+      "errors": [
+        "unreachable",
+        "precondition-unmet"
+      ],
+      "examples": [
+        {
+          "payload": {
+            "package": "com.android.settings"
+          },
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "action": "app_open",
+            "uri": "",
+            "package": "com.android.settings",
+            "executed": true
+          }
+        }
+      ]
+    },
+    "doctor/query/report": {
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {},
+      "out": {
+        "connector": "str",
+        "version": "str",
+        "status": "str"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "adb",
+            "version": "0.1.0",
+            "status": "ready"
+          }
+        }
+      ]
     }
   },
   "wires": []

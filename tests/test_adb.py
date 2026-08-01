@@ -31,12 +31,13 @@ ROUTE_FS_WRITE = "adb://host/fs/command/write"
 ROUTE_SYS_INFO = "adb://host/sys/query/info"
 ROUTE_APP_OPEN = "adb://host/app/command/open"
 ROUTE_APP_LIST = "adb://host/app/query/list"
+ROUTE_DOCTOR = "adb://host/doctor/query/report"
 
 ALL_ROUTES = {
     ROUTE_DEVICES, ROUTE_CAPTURE, ROUTE_SCREEN_INFO,
     ROUTE_TAP, ROUTE_SWIPE, ROUTE_KEY, ROUTE_TEXT,
     ROUTE_FS_LIST, ROUTE_FS_READ, ROUTE_FS_WRITE,
-    ROUTE_SYS_INFO, ROUTE_APP_OPEN, ROUTE_APP_LIST,
+    ROUTE_SYS_INFO, ROUTE_APP_OPEN, ROUTE_APP_LIST, ROUTE_DOCTOR,
 }
 
 
