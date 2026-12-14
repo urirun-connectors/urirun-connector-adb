@@ -1,0 +1,182 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "write"
+      ],
+      "id": "adb://host/app/command/open",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/app/command/open"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/app/query/list",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/app/query/list"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/devices/query/list",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/devices/query/list"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/doctor/query/report",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "write"
+      ],
+      "id": "adb://host/fs/command/write",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/fs/command/write"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/fs/query/list",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/fs/query/list"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/fs/query/read",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/fs/query/read"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "write"
+      ],
+      "id": "adb://host/input/command/key",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/input/command/key"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "write"
+      ],
+      "id": "adb://host/input/command/swipe",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/input/command/swipe"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "write"
+      ],
+      "id": "adb://host/input/command/tap",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/input/command/tap"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "write"
+      ],
+      "id": "adb://host/input/command/text",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/input/command/text"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/screen/query/capture",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/screen/query/capture"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/screen/query/info",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/screen/query/info"
+    },
+    {
+      "content_sha256": "sha256:a934491144cb8429c8597ad15fe0ed7cdc39cd39ea498b8e88339c937b775af9",
+      "effects": [
+        "read"
+      ],
+      "id": "adb://host/sys/query/info",
+      "scheme": "adb",
+      "source_id": "ADB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_adb/connector.manifest.json",
+      "uri": "adb://host/sys/query/info"
+    }
+  ],
+  "entry_count": 14,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "ADB_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_adb/connector.registry.policy",
+  "spec_sha256": "sha256:8575d1b0250828e39b2772ab0239ff6f1841a6295174a9fc36e83289ee8b10b7",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

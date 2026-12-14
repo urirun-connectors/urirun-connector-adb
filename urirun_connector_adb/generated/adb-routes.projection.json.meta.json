@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:bd87a55ef0f06855167dab9346a1eea3a8237ca2691cef1e232442ca51789464",
+  "entryCount": 14,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:0c7b33c2fdf511c532b07feddc7d5542c57d9cf6bde313e7bfeb9c423bde8b87",
+      "format": "toon@1",
+      "path": "urirun_connector_adb/generated/adb-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "ADB_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:942a160a408171f5e1fab8e0ba2e6833c62bc6cb475edcd9cc277914a738da28",
+  "source": "urirun_connector_adb/connector.registry.policy",
+  "specSha256": "sha256:8575d1b0250828e39b2772ab0239ff6f1841a6295174a9fc36e83289ee8b10b7",
+  "target": "urirun_connector_adb/generated/adb-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
