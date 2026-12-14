@@ -1,0 +1,16 @@
+# wellmanifest.registry/toon@1 projection=ADB_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[14]{id,uri,source_kind,effects}:
+  adb://host/app/command/open,adb://host/app/command/open,connector,write
+  adb://host/app/query/list,adb://host/app/query/list,connector,read
+  adb://host/devices/query/list,adb://host/devices/query/list,connector,read
+  adb://host/doctor/query/report,adb://host/doctor/query/report,connector,read
+  adb://host/fs/command/write,adb://host/fs/command/write,connector,write
+  adb://host/fs/query/list,adb://host/fs/query/list,connector,read
+  adb://host/fs/query/read,adb://host/fs/query/read,connector,read
+  adb://host/input/command/key,adb://host/input/command/key,connector,write
+  adb://host/input/command/swipe,adb://host/input/command/swipe,connector,write
+  adb://host/input/command/tap,adb://host/input/command/tap,connector,write
+  adb://host/input/command/text,adb://host/input/command/text,connector,write
+  adb://host/screen/query/capture,adb://host/screen/query/capture,connector,read
+  adb://host/screen/query/info,adb://host/screen/query/info,connector,read
+  adb://host/sys/query/info,adb://host/sys/query/info,connector,read
